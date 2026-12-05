@@ -10,12 +10,20 @@ import { CONFIG } from "../config";
  * (a Google Drive / Dropbox share link, a YouTube link, or a file in
  * `public/` such as /video.mp4) and the code updates itself.
  */
+
+/** Turn a normal Google Drive share link into a direct-play preview link. */
+function toPlayableUrl(url: string): string {
+  const m = url.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
+  if (m) return `https://drive.google.com/file/d/${m[1]}/preview`;
+  return url;
+}
+
 export function VideoSection() {
   const [qr, setQr] = useState<string>("");
 
   useEffect(() => {
     let alive = true;
-    QRCode.toDataURL(CONFIG.videoUrl, {
+    QRCode.toDataURL(toPlayableUrl(CONFIG.videoUrl), {
       width: 512,
       margin: 1,
       errorCorrectionLevel: "M",

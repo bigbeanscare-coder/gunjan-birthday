@@ -67,10 +67,12 @@ export const CONFIG = {
   musicUrl: Object.values(musicModules)[0] as string | undefined,
 
   // 🔗 THE SURPRISE VIDEO
-  // Put your video anywhere and paste its link here. The QR code updates itself.
-  //   • Google Drive / Dropbox → use a "anyone with the link" share URL
-  //   • YouTube / Instagram → paste the video link
-  //   • A file in this project → drop it in  public/video.mp4  and use "/video.mp4"
+  // Paste a normal Google Drive SHARE link here (…/file/d/<ID>/view?usp=…).
+  // It is turned into a direct-play link automatically, so the QR opens the
+  // video itself instead of the Drive preview page.
+  //   • Drive file must be shared as "Anyone with the link"
+  //   • YouTube link → works as-is
+  //   • A file in this project → drop it in public/video.mp4 and use "/video.mp4"
   videoUrl: "https://drive.google.com/file/d/1pAfJxIcCkiGn3zjLzRgmZzvKo9y2A-oh/view?usp=drive_link",
 
   letter: {
