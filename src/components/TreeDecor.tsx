@@ -191,14 +191,24 @@ export function Sign({ vb, progress }: { vb: VB; progress: MotionValue<number> }
           </g>
         </g>
 
-        {/* Live counter floating near the sign */}
-        <foreignObject x={-160} y={-140} width={320} height={40}>
-          <div className="flex justify-center items-center gap-2 text-wine/60 font-serif italic text-xs whitespace-nowrap">
-            <span>together for</span>
-            <span className="text-rosedeep font-medium not-italic tabular-nums">
-              {t.years > 0 && `${t.years}y `}
-              {t.days}d {t.hours}h {t.mins}m {t.secs}s
-            </span>
+        {/* Live counter — sits to the side of the sign, on a soft pill so it stays readable */}
+        <foreignObject x={30} y={-104} width={230} height={44}>
+          <div className="flex justify-start items-center">
+            <div
+              className="flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1.5 text-[11px] shadow-sm"
+              style={{
+                background: "rgba(255,250,242,0.92)",
+                border: "1px solid rgba(217,183,122,0.6)",
+                backdropFilter: "blur(2px)",
+              }}
+            >
+              <span className="font-serif italic text-wine/70">together for</span>
+              <span className="font-medium not-italic tabular-nums text-rosedeep">
+                {t.years > 0 && `${t.years}y `}
+                {t.days}d {t.hours}h {t.mins}m {t.secs}s
+              </span>
+              <span className="text-rosedeep">♥</span>
+            </div>
           </div>
         </foreignObject>
       </motion.g>

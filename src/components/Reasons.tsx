@@ -2,16 +2,16 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 
 const REASONS = [
-  { id: 1, text: "The way you smile when you're shy.", emoji: "😊" },
-  { id: 2, text: "How you always know when I need a hug.", emoji: "🤗" },
-  { id: 3, text: "Your obsession with small things.", emoji: "✨" },
-  { id: 4, text: "The way you say my name.", emoji: "❤️" },
-  { id: 5, text: "Your kindness towards everyone.", emoji: "🌸" },
-  { id: 6, text: "How you look at me when you think I'm not looking.", emoji: "🥺" },
-  { id: 7, text: "Your laugh—it's my favourite sound.", emoji: "🎶" },
-  { id: 8, text: "The way you protect us.", emoji: "🛡️" },
-  { id: 9, text: "How you make even ordinary days feel like a celebration.", emoji: "🎊" },
-  { id: 10, text: "Because you are simply... you.", emoji: "👑" },
+  { id: 1, text: "Because you are a duck. 🦆", emoji: "🦆" },
+  { id: 2, text: "You care — about everything, about everyone.", emoji: "🫶" },
+  { id: 3, text: "You stopped fighting. (Growth! 😂)", emoji: "😂" },
+  { id: 4, text: "You love travelling — and I love going with you.", emoji: "✈️" },
+  { id: 5, text: "You are brilliant. Genuinely.", emoji: "🧠" },
+  { id: 6, text: "You don't fall asleep while I drive.", emoji: "🚗" },
+  { id: 7, text: "You make coffee for me.", emoji: "☕" },
+  { id: 8, text: "You eat less so I can eat more. (hahaha)", emoji: "🍽️" },
+  { id: 9, text: "You sit on my face.", emoji: "😳" },
+  { id: 10, text: "You drive me hard — and make me hard too.", emoji: "😏" },
 ];
 
 function Card({ reason }: { reason: typeof REASONS[0] }) {
