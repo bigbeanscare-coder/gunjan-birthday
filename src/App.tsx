@@ -9,6 +9,7 @@ import { MemoryTree } from "./components/MemoryTree";
 import { MusicToggle } from "./components/MusicToggle";
 import { ReasonsSection } from "./components/Reasons";
 import { Splash } from "./components/Splash";
+import { VideoSection } from "./components/VideoSection";
 import { audio } from "./lib/audio";
 import { sparkleTap } from "./lib/confetti";
 
@@ -64,6 +65,7 @@ export default function App() {
         <MemoryTree />
         <ReasonsSection />
         <GiftSection />
+        <VideoSection />
         <CakeSection />
         <Finale />
       </main>

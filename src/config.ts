@@ -66,6 +66,13 @@ export const CONFIG = {
 
   musicUrl: Object.values(musicModules)[0] as string | undefined,
 
+  // 🔗 THE SURPRISE VIDEO
+  // Put your video anywhere and paste its link here. The QR code updates itself.
+  //   • Google Drive / Dropbox → use a "anyone with the link" share URL
+  //   • YouTube / Instagram → paste the video link
+  //   • A file in this project → drop it in  public/video.mp4  and use "/video.mp4"
+  videoUrl: "https://example.com/your-video-here",
+
   letter: {
     greeting: "My dearest Gunjan,",
     paragraphs: [

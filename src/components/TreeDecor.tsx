@@ -191,8 +191,8 @@ export function Sign({ vb, progress }: { vb: VB; progress: MotionValue<number> }
           </g>
         </g>
 
-        {/* Live counter — sits to the side of the sign, on a soft pill so it stays readable */}
-        <foreignObject x={30} y={-104} width={230} height={44}>
+        {/* Live counter — far to the right of the sign, on a soft pill so it stays readable */}
+        <foreignObject x={185} y={-92} width={230} height={44}>
           <div className="flex justify-start items-center">
             <div
               className="flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1.5 text-[11px] shadow-sm"
