@@ -171,6 +171,11 @@ export function Sign({ vb, progress }: { vb: VB; progress: MotionValue<number> }
   const t = useTogetherCounter();
   const sx = vb.cx + vb.signDx;
   const sy = vb.baseY + 6;
+  // keep the counter pill fully on-screen: sit it to the right of the sign on
+  // wide screens, but tuck it just left of the sign on narrow phones.
+  const wide = vb.w > 700;
+  const pillX = wide ? 90 : -218;
+  const pillY = wide ? -92 : -150;
 
   return (
     <g transform={`translate(${sx} ${sy})`}>
@@ -192,7 +197,7 @@ export function Sign({ vb, progress }: { vb: VB; progress: MotionValue<number> }
         </g>
 
         {/* Live counter — far to the right of the sign, on a soft pill so it stays readable */}
-        <foreignObject x={185} y={-92} width={230} height={44}>
+        <foreignObject x={pillX} y={pillY} width={230} height={44}>
           <div className="flex justify-start items-center">
             <div
               className="flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1.5 text-[11px] shadow-sm"
