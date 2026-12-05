@@ -41,10 +41,10 @@ export const CONFIG = {
   journey: { month: 9, day: 12, year: 2022, label: "12 · 09", caption: "where we began" },
 
   wishes: [
-    "May this year wrap you in soft mornings and golden evenings.",
-    "May every wish you whisper find its way back to you.",
-    "You make the world gentler just by being in it.",
-    "Here's to you — my favourite person, today and always.",
+    "Is aane wale saal me hum saath honge, aur hamesha saath rahenge. ♥",
+    "Har wish jo tum dhoondti ho, wo wapas tumhare paas aaye.",
+    "Tum bas apne aap me itni pyaari ho ki duniya thodi soft ho jaati hai.",
+    "Aaj ke din, aur har din, tum meri favourite insaan ho, hamesha.",
   ],
 
   photos: Object.keys(photoModules)
@@ -71,7 +71,7 @@ export const CONFIG = {
   //   • Google Drive / Dropbox → use a "anyone with the link" share URL
   //   • YouTube / Instagram → paste the video link
   //   • A file in this project → drop it in  public/video.mp4  and use "/video.mp4"
-  videoUrl: "https://example.com/your-video-here",
+  videoUrl: "https://drive.google.com/file/d/1pAfJxIcCkiGn3zjLzRgmZzvKo9y2A-oh/view?usp=drive_link",
 
   letter: {
     greeting: "My dearest Gunjan,",

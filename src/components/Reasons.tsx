@@ -2,16 +2,16 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 
 const REASONS = [
-  { id: 1, text: "Because you are a duck. 🦆", emoji: "🦆" },
-  { id: 2, text: "You care — about everything, about everyone.", emoji: "🫶" },
-  { id: 3, text: "You stopped fighting. (Growth! 😂)", emoji: "😂" },
-  { id: 4, text: "You love travelling — and I love going with you.", emoji: "✈️" },
+  { id: 1, text: "Because you are a duck.", emoji: "🦆" },
+  { id: 2, text: "You care about everything, and everyone.", emoji: "🫶" },
+  { id: 3, text: "You stopped fighting. (Finally!)", emoji: "😂" },
+  { id: 4, text: "You love travelling, and I love going with you.", emoji: "✈️" },
   { id: 5, text: "You are brilliant. Genuinely.", emoji: "🧠" },
   { id: 6, text: "You don't fall asleep while I drive.", emoji: "🚗" },
   { id: 7, text: "You make coffee for me.", emoji: "☕" },
   { id: 8, text: "You eat less so I can eat more. (hahaha)", emoji: "🍽️" },
   { id: 9, text: "You sit on my face.", emoji: "😳" },
-  { id: 10, text: "You drive me hard — and make me hard too.", emoji: "😏" },
+  { id: 10, text: "You drive me hard, and make me hard too.", emoji: "😏" },
 ];
 
 function Card({ reason }: { reason: typeof REASONS[0] }) {
