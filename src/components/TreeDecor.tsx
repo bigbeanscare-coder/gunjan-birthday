@@ -174,7 +174,7 @@ export function Sign({ vb, progress }: { vb: VB; progress: MotionValue<number> }
   // keep the counter pill fully on-screen: sit it to the right of the sign on
   // wide screens, but tuck it just left of the sign on narrow phones.
   const wide = vb.w > 700;
-  const pillX = wide ? 90 : -218;
+  const pillX = wide ? 68 : -218;
   const pillY = wide ? -92 : -150;
 
   return (
