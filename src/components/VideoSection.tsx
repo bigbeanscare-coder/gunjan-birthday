@@ -11,10 +11,10 @@ import { CONFIG } from "../config";
  * `public/` such as /video.mp4) and the code updates itself.
  */
 
-/** Turn a normal Google Drive share link into a direct-play preview link. */
+/** Turn a normal Google Drive share link into a direct-play video file URL. */
 function toPlayableUrl(url: string): string {
   const m = url.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
-  if (m) return `https://drive.google.com/file/d/${m[1]}/preview`;
+  if (m) return `https://drive.google.com/uc?export=download&id=${m[1]}`;
   return url;
 }
 
