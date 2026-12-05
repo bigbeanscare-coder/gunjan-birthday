@@ -56,7 +56,7 @@ const LAYOUTS: Record<LayoutName, Layout> = {
     minDist: 146,
     photoX: [32, 448],
     photoY: [215, 852],
-    signDx: 132,
+    signDx: 40,
   },
   // desktops / tablets: a wide, spreading tree
   wide: {
