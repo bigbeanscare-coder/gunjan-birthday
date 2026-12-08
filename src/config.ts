@@ -85,6 +85,7 @@ export const CONFIG = {
       "That feeling when you won't sleep while I drive is different. And your support when I feel weak is also very different and pretty.",
       "Again, Happy Birthday sweetheart.",
     ],
+    ],
     signoff: "Forever yours,",
     signature: "your favourite human",
     ps: "P.S. Ab jaao… cake kaato!",
